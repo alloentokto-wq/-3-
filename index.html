@@ -1,0 +1,176 @@
+<html>
+<head>
+    <meta charset="UTF-8">
+    <title>Лабораторная 3 — Задание 1</title>
+    <link rel="stylesheet" href="style.css">
+    <style>
+body {
+    margin: 20px;
+    font-family: Arial, sans-serif;
+}
+
+/* Горизонтальное меню */
+.menu {
+    background: #333;
+    padding: 10px 0;
+    margin-bottom: 20px;
+    text-align: center;
+}
+.menu a {
+    color: white;
+    text-decoration: none;
+    padding: 10px 20px;
+    margin: 0 5px;
+    background: #555;
+    border-radius: 4px;
+}
+.menu a:hover {
+    background: #777;
+}
+
+/* Контейнер для колонок */
+.container {
+    width: 100%;
+}
+
+/* Левая колонка */
+.left {
+    float: left;
+    width: 25%;
+    background: #f0f0f0;
+    padding: 15px;
+    box-sizing: border-box;
+    border: 1px solid #ccc;
+}
+
+/* Правая колонка */
+.right {
+    float: right;
+    width: 25%;
+    background: #f0f0f0;
+    padding: 15px;
+    box-sizing: border-box;
+    border: 1px solid #ccc;
+}
+
+/* Центральная колонка */
+.center {
+    overflow: hidden;
+    /*всё, что выходит за границы блока — обрезается и не показывается*/
+    background: #e0f7fa;
+    padding: 15px;
+    box-sizing: border-box;
+    border: 1px solid #009688;
+}
+
+
+.base {
+    position: relative;
+    width: 200px;
+    height: 100px;
+    border: 2px solid #67f562;
+    background: linear-gradient(to right, #d1f55b, #c2e9ff);
+    font-size: 36px;
+    font-family: Arial;
+    font-weight: bold;
+    overflow: hidden;
+    margin-bottom: 20px;
+}
+
+.txt {
+    font-size: 36px;
+    font-weight: bold;
+    margin: 15% auto;
+    width: 100px;
+    text-align: center;
+}
+
+.pet-container {
+    overflow: hidden;
+}
+.pet-container .base {
+    float: left;
+    margin-right: 20px;
+}
+
+.layer {
+    position: absolute;
+    bottom: -100%;
+    left: 0;
+    width: inherit;
+    height: inherit;
+    text-align: center;
+    text-decoration: none;
+    background-color: rgba(10, 80, 180, 0.45);
+    transition: bottom 0.3s; /* Анимируем bottom */
+    color: white;
+    font-size: 18px;
+    font-weight: normal;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+}
+
+.base:hover .layer {
+    bottom: -25%;               /* Появляется снизу вверх */
+}
+
+/* Адаптивность */
+@media (max-width: 600px) {
+    .left, .right {
+        float: none;
+        width: 100%;
+        margin-bottom: 10px;
+    }
+    .center {
+        overflow: visible;
+    }
+}
+    </style>
+</head>
+<body>
+    <div class="menu">
+        <a href="#">Главная</a>
+        <a href="#">О нас</a>
+        <a href="#">Новости</a>
+        <a href="zad2.html">Задание2</a>
+        <a href="zad3.html">Задание3</a>
+        <a href="#">Контакты</a>
+    </div>
+
+    <div class="container">
+        <div class="left">
+            <h3>Новости</h3>
+            <p>За год действия административной ответственности число зарегистрированных питомцев в Подмосковье
+                выросло в 3,5 раза — до 36,6 тысячи, сообщает пресс-служба министерства сельского хозяйства и
+                продовольствия региона.
+            С марта 2025 года в регионе ввели штрафы для владельцев незарегистрированных собак.</p>
+        </div>
+
+        <div class="right">
+            <h3>О нас</h3>
+            <p>Гавмяу - это магазин, созданный для кошек и их людей. Мы знаем, что ваш питомец — не просто животное,
+            а полноправный член семьи. Поэтому мы тщательно отбираем только качественные корма, удобные лежанки,
+            безопасные игрушки и стильные аксессуары. Наша цель — чтобы каждая кошка была сыта, здорова
+            и счастлива, а вы тратили меньше времени на поиски нужных товаров.</p>
+        </div>
+
+        <div class="center">
+            <div class="pet-container">
+                <div class="base">
+                    <p class="txt">Кошка</p>
+                    <a href="#" class="layer">кошка</a>
+                </div>
+                <div class="base">
+                    <p class="txt">Собака</p>
+                    <a href="#" class="layer">собака</a>
+                </div>
+                <div class="base">
+                    <p class="txt">Крыса</p>
+                    <a href="#" class="layer">крыса</a>
+                </div>
+            </div>
+        </div>
+    </div>
+</body>
+</html>
